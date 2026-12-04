@@ -1,0 +1,972 @@
+{
+  "schemaVersion": 1,
+  "publishedAt": "2026-12-03",
+  "packs": [
+    {
+      "id": "examined-life",
+      "title": "The Examined Life",
+      "subtitle": "Questions inspired by philosophy",
+      "symbol": "scroll.fill",
+      "palette": "gold",
+      "isNew": true,
+      "minimumAppVersion": "1.1",
+      "questions": [
+        {
+          "id": "examined-life-01",
+          "text": "Which belief about how to live have you accepted without examining it for yourself?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-02",
+          "text": "If people fully understood what was good, would they still choose what was wrong?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-03",
+          "text": "Would being good still matter if no one could ever know what you did?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-04",
+          "text": "When reason and desire pull in different directions, which should lead?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-05",
+          "text": "If happiness is a way of living rather than a passing feeling, what habits create it?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-06",
+          "text": "Which quality is hardest for you to balance between too little and too much?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-07",
+          "text": "What makes a relationship valuable for its own sake, rather than for what either person gets from it?",
+          "category": "Us"
+        },
+        {
+          "id": "examined-life-08",
+          "text": "Can practicing respect eventually change what you genuinely feel?",
+          "category": "Us"
+        },
+        {
+          "id": "examined-life-09",
+          "text": "Which relationships have most shaped the person you are becoming?",
+          "category": "Us"
+        },
+        {
+          "id": "examined-life-10",
+          "text": "Where in your life might a less forceful approach accomplish more?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-11",
+          "text": "When has yielding been wiser than pushing harder?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-12",
+          "text": "What are you spending energy trying to control that is not yours to control?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-13",
+          "text": "When events are outside your control, what part of your response is still yours?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-14",
+          "text": "Which of your strongest beliefs would survive if you seriously questioned it?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-15",
+          "text": "If you doubted everything your senses told you, what could you still know for certain?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-16",
+          "text": "What makes you the same person you were ten years ago?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "examined-life-17",
+          "text": "Do we use reason to decide what to want, or mostly to pursue what we already want?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-18",
+          "text": "Is an action morally admirable if it is done only for praise or personal benefit?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-19",
+          "text": "What promise should be kept even when breaking it would make life easier?",
+          "category": "Us"
+        },
+        {
+          "id": "examined-life-20",
+          "text": "When do we risk valuing people mainly for what they can do for us?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-21",
+          "text": "Where should personal freedom end and responsibility to others begin?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-22",
+          "text": "Are some pleasures more valuable than others, even if they are less immediately enjoyable?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-23",
+          "text": "Which choice about who you will become can no one else make for you?",
+          "category": "The Future"
+        },
+        {
+          "id": "examined-life-24",
+          "text": "What part of becoming yourself requires a decision rather than more information?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-25",
+          "text": "Which of your values feel truly yours, and which were handed to you?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-26",
+          "text": "If you had to live this exact life again and again, how would that change the way you live now?",
+          "category": "The Future"
+        },
+        {
+          "id": "examined-life-27",
+          "text": "Can we be fully free while still being responsible for one another?",
+          "category": "Us"
+        },
+        {
+          "id": "examined-life-28",
+          "text": "How can two people support each other's freedom without trying to shape each other?",
+          "category": "Us"
+        },
+        {
+          "id": "examined-life-29",
+          "text": "Can a life be worth embracing even when the world offers no final explanation?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "examined-life-30",
+          "text": "What rule would you choose for society if you did not know who you would be in it?",
+          "category": "Life & Meaning"
+        }
+      ]
+    },
+    {
+      "id": "life-at-home",
+      "title": "Life at Home",
+      "subtitle": "Routines, preferences, and sharing a space",
+      "symbol": "sofa.fill",
+      "palette": "blue",
+      "isNew": true,
+      "minimumAppVersion": "1.1",
+      "questions": [
+        {
+          "id": "life-at-home-01",
+          "text": "What does your ideal slow morning at home look like?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-02",
+          "text": "What helps you relax as soon as you get home?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-03",
+          "text": "How do you most like to spend an evening when neither of us has plans?",
+          "category": "Us"
+        },
+        {
+          "id": "life-at-home-04",
+          "text": "Do you prefer music, television, conversation, or quiet in the background at home?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-05",
+          "text": "What temperature would you keep the house if no one else had a vote?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-06",
+          "text": "What is one thing you always want to have stocked at home?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-07",
+          "text": "What small comfort at home improves your mood every time?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-08",
+          "text": "What is your favorite way to spend a rainy day at home?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-09",
+          "text": "Which household task do you secretly enjoy?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-10",
+          "text": "Which household task would you happily never do again?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-11",
+          "text": "If you could automate one household task forever, which one would you choose?",
+          "category": "The Future"
+        },
+        {
+          "id": "life-at-home-12",
+          "text": "How tidy does a room need to be before you can relax in it?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-13",
+          "text": "Do you prefer doing chores a little at a time or all at once?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-14",
+          "text": "Would you rather have set household jobs or decide as things come up?",
+          "category": "Us"
+        },
+        {
+          "id": "life-at-home-15",
+          "text": "What everyday item are you surprisingly particular about?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-16",
+          "text": "What small inconvenience at home bothers you more than it probably should?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-17",
+          "text": "Which room or corner matters most to you in a home?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-18",
+          "text": "What kind of lighting makes a room feel most comfortable to you?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-19",
+          "text": "What scent makes a home feel inviting to you?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-20",
+          "text": "How many pillows is the right number for a bed or couch?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-21",
+          "text": "Would you rather have a bigger kitchen, a bigger living room, or more outdoor space?",
+          "category": "The Future"
+        },
+        {
+          "id": "life-at-home-22",
+          "text": "Which room would you redesign first if time and money were no concern?",
+          "category": "The Future"
+        },
+        {
+          "id": "life-at-home-23",
+          "text": "If we had an extra room, what would you want it to become?",
+          "category": "The Future"
+        },
+        {
+          "id": "life-at-home-24",
+          "text": "What is one home purchase you think is worth spending more on?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-25",
+          "text": "Would you rather have people over often or keep home mostly private?",
+          "category": "Us"
+        },
+        {
+          "id": "life-at-home-26",
+          "text": "What helps you enjoy having guests over?",
+          "category": "Us"
+        },
+        {
+          "id": "life-at-home-27",
+          "text": "What habit from the home you grew up in do you still carry with you?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "life-at-home-28",
+          "text": "What would you want guests to feel when they visit our home?",
+          "category": "Us"
+        },
+        {
+          "id": "life-at-home-29",
+          "text": "What is one household system that makes daily life easier when it works?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "life-at-home-30",
+          "text": "What change would make life at home easier or more enjoyable right now?",
+          "category": "Us"
+        }
+      ]
+    },
+    {
+      "id": "would-you-rather",
+      "title": "Would You Rather",
+      "subtitle": "Choices, tradeoffs, and unusual scenarios",
+      "symbol": "arrow.left.arrow.right",
+      "palette": "plum",
+      "isNew": true,
+      "minimumAppVersion": "1.1",
+      "questions": [
+        {
+          "id": "would-you-rather-01",
+          "text": "Would you rather have one extra hour each morning or one extra hour each evening, and how would you use it?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-02",
+          "text": "Would you rather always arrive 30 minutes early or 10 minutes late?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-03",
+          "text": "Would you rather plan a free day in advance or decide what to do as it unfolds?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-04",
+          "text": "Would you rather repeat a favorite trip or visit somewhere neither of us has been?",
+          "category": "The Future"
+        },
+        {
+          "id": "would-you-rather-05",
+          "text": "Would you rather give up movies and television for a year or give up music for a year?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-06",
+          "text": "Would you rather have every weekend completely open or have something planned for each one?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-07",
+          "text": "Would you rather be able to speak every language or play every musical instrument?",
+          "category": "The Future"
+        },
+        {
+          "id": "would-you-rather-08",
+          "text": "Would you rather remember everything clearly or be able to forget anything you chose?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "would-you-rather-09",
+          "text": "Would you rather replay one good day from your past or preview one day from your future?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "would-you-rather-10",
+          "text": "Would you rather redo one decision from your past or learn what would have happened if you had chosen differently?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "would-you-rather-11",
+          "text": "Would you rather live near everyone you love or in the place you love most?",
+          "category": "The Future"
+        },
+        {
+          "id": "would-you-rather-12",
+          "text": "Would you rather stay in one place you love for the rest of your life or move somewhere new every five years?",
+          "category": "The Future"
+        },
+        {
+          "id": "would-you-rather-13",
+          "text": "Would you rather have a small home in a perfect location or a large home far from everything?",
+          "category": "The Future"
+        },
+        {
+          "id": "would-you-rather-14",
+          "text": "Would you rather host a gathering or attend one without having to help?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-15",
+          "text": "Would you rather have someone cook every meal or handle every household chore?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-16",
+          "text": "Would you rather be slightly overdressed or slightly underdressed for every occasion?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-17",
+          "text": "Would you rather find money you had forgotten about or receive a thoughtful letter you were not expecting?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-18",
+          "text": "Would you rather own fewer things you love or plenty of things you merely like?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "would-you-rather-19",
+          "text": "Would you rather be excellent at starting projects or excellent at finishing them?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "would-you-rather-20",
+          "text": "Would you rather always know where your keys are or never need to charge your phone?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-21",
+          "text": "Would you rather win an argument or discover that the other person had a better point?",
+          "category": "Us"
+        },
+        {
+          "id": "would-you-rather-22",
+          "text": "Would you rather have a pet that could talk or be able to understand every animal?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-23",
+          "text": "Would you rather pause time for one hour each day or rewind ten minutes once each day?",
+          "category": "The Future"
+        },
+        {
+          "id": "would-you-rather-24",
+          "text": "Would you rather know the answer to one great mystery about the universe or one question about your own future?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "would-you-rather-25",
+          "text": "Would you rather have a perfect photograph of every important moment or remember each one perfectly without a photograph?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "would-you-rather-26",
+          "text": "Would you rather spend an unexpected free day outside exploring or at home doing nothing?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-27",
+          "text": "Would you rather always choose what we eat or always choose what we watch?",
+          "category": "Us"
+        },
+        {
+          "id": "would-you-rather-28",
+          "text": "Would you rather be the person who makes the plans or the person who just shows up?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "would-you-rather-29",
+          "text": "Would you rather try something new together every month or return to a favorite tradition every month?",
+          "category": "Us"
+        },
+        {
+          "id": "would-you-rather-30",
+          "text": "Would you rather keep one difficult experience and everything it taught you, or replace it with an easier experience and lose what you learned?",
+          "category": "Memory Lane"
+        }
+      ]
+    },
+    {
+      "id": "food-and-favorites",
+      "title": "Food & Favorites",
+      "subtitle": "Meals, tastes, and food memories",
+      "symbol": "fork.knife",
+      "palette": "gold",
+      "isNew": true,
+      "minimumAppVersion": "1.1",
+      "questions": [
+        {
+          "id": "food-and-favorites-01",
+          "text": "What meal could you happily eat every week without getting tired of it?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-02",
+          "text": "What popular food have you never understood the appeal of?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-03",
+          "text": "What food do you love that you rarely find anyone else excited about?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-04",
+          "text": "Do you usually choose sweet or savory when both are available?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-05",
+          "text": "What breakfast is good enough to get up early for?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-06",
+          "text": "What snack should always be available on a road trip?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-07",
+          "text": "What is your most reliable comfort food?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-08",
+          "text": "What food do you think tastes even better the next day?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-09",
+          "text": "What ingredient makes almost any meal better?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-10",
+          "text": "What is your strongest food opinion?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-11",
+          "text": "At a new restaurant, do you order something familiar or something you have never tried?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-12",
+          "text": "Do you like sharing dishes or having your own plate?",
+          "category": "Us"
+        },
+        {
+          "id": "food-and-favorites-13",
+          "text": "Would you choose a formal restaurant or a small casual place with exceptional food?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-14",
+          "text": "What dish do you use to judge whether a restaurant is good?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-15",
+          "text": "How much does the setting matter when the food is excellent?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-16",
+          "text": "What dish would you most like to learn how to make well?",
+          "category": "The Future"
+        },
+        {
+          "id": "food-and-favorites-17",
+          "text": "What meal can you cook without needing to think about it?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-18",
+          "text": "Which part of cooking do you enjoy most, if any?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-19",
+          "text": "Do you prefer following a recipe exactly or adjusting it as you go?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "food-and-favorites-20",
+          "text": "If we hosted a dinner for friends, what would you want to serve?",
+          "category": "Us"
+        },
+        {
+          "id": "food-and-favorites-21",
+          "text": "What treat did you look forward to most when you were young?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "food-and-favorites-22",
+          "text": "What dish best represents where or how you grew up?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "food-and-favorites-23",
+          "text": "What smell from a kitchen takes you back to a specific time?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "food-and-favorites-24",
+          "text": "What is the most memorable meal you have had, and what made it memorable?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "food-and-favorites-25",
+          "text": "Which holiday or celebration food matters most to you?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "food-and-favorites-26",
+          "text": "What food did you once dislike but now enjoy?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "food-and-favorites-27",
+          "text": "What is something you have never eaten but would genuinely like to try?",
+          "category": "The Future"
+        },
+        {
+          "id": "food-and-favorites-28",
+          "text": "What food tradition would you enjoy starting together?",
+          "category": "Us"
+        },
+        {
+          "id": "food-and-favorites-29",
+          "text": "What is something I order that you now associate with me?",
+          "category": "Us"
+        },
+        {
+          "id": "food-and-favorites-30",
+          "text": "If we planned an entire day around food, what would it include?",
+          "category": "Us"
+        }
+      ]
+    },
+    {
+      "id": "money-and-priorities",
+      "title": "Money & Priorities",
+      "subtitle": "Spending, saving, comfort, and what matters",
+      "symbol": "banknote.fill",
+      "palette": "olive",
+      "isNew": true,
+      "minimumAppVersion": "1.1",
+      "questions": [
+        {
+          "id": "money-and-priorities-01",
+          "text": "When do you feel most comfortable spending money?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-02",
+          "text": "What kind of purchase is easiest to regret?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-03",
+          "text": "What do you never mind paying for?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-04",
+          "text": "Which convenience is worth paying extra for?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-05",
+          "text": "What is one thing where quality matters enough to spend more?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-06",
+          "text": "What is one thing you are happy to buy as cheaply as possible?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-07",
+          "text": "Would you rather save for one big experience or make several smaller improvements to daily life?",
+          "category": "The Future"
+        },
+        {
+          "id": "money-and-priorities-08",
+          "text": "What do you most enjoy saving toward?",
+          "category": "The Future"
+        },
+        {
+          "id": "money-and-priorities-09",
+          "text": "What feels like a luxury to you even if it is not expensive?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-10",
+          "text": "Which small expense adds more happiness than its price suggests?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-11",
+          "text": "Are you naturally more likely to plan a purchase or decide in the moment?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-12",
+          "text": "How much research do you like to do before a major purchase?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-13",
+          "text": "Does a detailed budget feel helpful or restrictive to you?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-14",
+          "text": "How long do you prefer to think before buying something nonessential?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-15",
+          "text": "Would you rather spend money to save time or save money by doing something yourself?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "money-and-priorities-16",
+          "text": "Do you value experiences or possessions more, and when does that answer change?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "money-and-priorities-17",
+          "text": "What makes a gift feel generous regardless of its price?",
+          "category": "Us"
+        },
+        {
+          "id": "money-and-priorities-18",
+          "text": "What is the best thing money can make easier?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "money-and-priorities-19",
+          "text": "What does financial security look like in everyday life, without naming a specific number?",
+          "category": "The Future"
+        },
+        {
+          "id": "money-and-priorities-20",
+          "text": "Which financial risk seems reasonable to you, and which never would?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "money-and-priorities-21",
+          "text": "What did the people who raised you teach you about spending, intentionally or not?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "money-and-priorities-22",
+          "text": "What is the first thing you remember saving your own money to buy?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "money-and-priorities-23",
+          "text": "What money habit from your upbringing would you keep?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "money-and-priorities-24",
+          "text": "What money habit from your upbringing would you leave behind?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "money-and-priorities-25",
+          "text": "What belief about money has changed most as you have gotten older?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "money-and-priorities-26",
+          "text": "If you received unexpected money, what portion would you want to enjoy now and what portion would you save?",
+          "category": "The Future"
+        },
+        {
+          "id": "money-and-priorities-27",
+          "text": "What shared goal would feel genuinely exciting to save for?",
+          "category": "Us"
+        },
+        {
+          "id": "money-and-priorities-28",
+          "text": "If one category of our spending had to be protected, which should it be?",
+          "category": "Us"
+        },
+        {
+          "id": "money-and-priorities-29",
+          "text": "What kind of life would be worth earning less money for?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "money-and-priorities-30",
+          "text": "What do you most want money to make possible in our life together?",
+          "category": "Us"
+        }
+      ]
+    },
+    {
+      "id": "postcards-and-passports",
+      "title": "Postcards & Passports",
+      "subtitle": "Places, trips, and travel stories",
+      "symbol": "suitcase.rolling.fill",
+      "palette": "rust",
+      "isNew": true,
+      "minimumAppVersion": "1.1",
+      "questions": [
+        {
+          "id": "postcards-and-passports-01",
+          "text": "Which trip would you call your favorite, and what made it stand out?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-02",
+          "text": "Of all the places you have visited, where did you feel most at ease?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-03",
+          "text": "Which country surprised you most, and what did you get wrong about it beforehand?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-04",
+          "text": "Which state or region would you most happily revisit?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-05",
+          "text": "What city have you enjoyed exploring the most?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-06",
+          "text": "What place was even more beautiful in person than it was in photographs?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-07",
+          "text": "What destination did you enjoy more than you expected?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-08",
+          "text": "What place did not live up to your expectations, and why?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-09",
+          "text": "What is the funniest thing that has happened to you while traveling?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-10",
+          "text": "What travel mistake became a good story later?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-11",
+          "text": "When has getting lost led you somewhere worthwhile?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-12",
+          "text": "What is the strangest or most unexpected thing you have eaten on a trip?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-13",
+          "text": "What small cultural difference have you found especially interesting?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "postcards-and-passports-14",
+          "text": "What local tradition or custom would you love to experience again?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-15",
+          "text": "What is the most memorable conversation you have had with someone while traveling?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-16",
+          "text": "What object, ticket, photograph, or souvenir from a trip means the most to you?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-17",
+          "text": "What smell, sound, or taste instantly takes you back to a place you visited?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-18",
+          "text": "What was your favorite trip when you were younger?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-19",
+          "text": "Who most influenced the way you like to travel?",
+          "category": "Memory Lane"
+        },
+        {
+          "id": "postcards-and-passports-20",
+          "text": "Do you prefer carefully planned trips or plenty of room to improvise?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "postcards-and-passports-21",
+          "text": "Do you enjoy the journey itself or mostly look forward to arriving?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "postcards-and-passports-22",
+          "text": "Would you rather take one long trip each year or several shorter ones?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "postcards-and-passports-23",
+          "text": "What kind of place makes you want to slow down and stay longer?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "postcards-and-passports-24",
+          "text": "What part of travel do you enjoy most: planning, getting there, exploring, or remembering it afterward?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "postcards-and-passports-25",
+          "text": "What part of travel tests your patience the most?",
+          "category": "Everyday Gratitude"
+        },
+        {
+          "id": "postcards-and-passports-26",
+          "text": "What makes someone a good travel partner?",
+          "category": "Us"
+        },
+        {
+          "id": "postcards-and-passports-27",
+          "text": "What place do you understand differently because you visited it?",
+          "category": "Life & Meaning"
+        },
+        {
+          "id": "postcards-and-passports-28",
+          "text": "What trip would you most like us to take together?",
+          "category": "Us"
+        },
+        {
+          "id": "postcards-and-passports-29",
+          "text": "If you could spend a month anywhere with no obligations, where would you choose?",
+          "category": "The Future"
+        },
+        {
+          "id": "postcards-and-passports-30",
+          "text": "What do you think traveling reveals about a person?",
+          "category": "Life & Meaning"
+        }
+      ]
+    }
+  ]
+}
